@@ -40,7 +40,6 @@
     pre-commit
     ripgrep
     sshpass
-    television
     tio
     vim-full
     wget
